@@ -1,0 +1,8 @@
+name=Full Save Slots
+id=FullSaveSlots
+author=Codex
+description=Manage single-player save slots and show a Hellfire Made It intro.
+require=\ZombieBuddy
+javaJarFile=media/java/client/FullSaveSlotsJava.jar
+javaPkgName=com.hellfire.fullsaveslots
+ZBVersionMin=2.3.4
